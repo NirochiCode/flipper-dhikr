@@ -1,6 +1,6 @@
 # Hardware test checklist
 
-Install the build that matches your firmware (see README), then work through the list. Record
+Install the build that matches your firmware (see [USER_GUIDE.md](USER_GUIDE.md#installation)), then work through the list. Record
 the firmware version and the results in this file. Screenshots: see
 [SCREENSHOT_CHECKLIST.md](SCREENSHOT_CHECKLIST.md).
 
